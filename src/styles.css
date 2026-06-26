@@ -1,3 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+
+@theme{
+    /*Color palette */
+    --color-primary: #1A1A1A;
+    --color-secondary: #8C6239;
+    --color-tertiary: #D4AF37;
+    --color-neutral: #F5F5F0;
+    --color-base: #0A0A0A;
+
+    /*Typpgraphy*/
+    --font-header: "Prayfair Display", serif;
+    --font-body: "Inter", sans-serif;
+
+   
+}
+body {
+    /*Global styles*/
+    backgoud-color: var(--color-base);
+    color: var(--color-neutral);
+    font-family: var(--font-body);
+}
+ 
