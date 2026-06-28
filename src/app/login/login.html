@@ -6,7 +6,8 @@
         </h1>
 
         <div class="flex gap-4 text-xs md:text-sm items-center">
-            <span class="text-neutral/60 hidden sm:inline">¿No tienes cuenta?</span>
+            <span class="text-neutral/60 hidden sm:inline
+            hover:text-white">¿No tienes cuenta?</span>
             <button class="border border-secondary/50 hover:border-secondary text-secondary
             hover:text-tertiary px-4 py-2 rounded-md font-medium transition-all duration-300">
             Join as Barber
@@ -29,23 +30,26 @@
                 </h3>
                 <p class="text-xs font-header pl-4 ">Acceso para Barberos. Gesriona ti agenda y   tus servicios</p> 
 
-                <div class="flex justify-center pt-5 items-center">
-                    <button class="flex border border-neutral/10 border-r-0 rounded-l-sm rounded-r-none font-header pt-0.5 pb-0.5 pl-5
+                <div class="flex justify-center pt-5 items-center md:max-w-md mx-auto pl-5 pr-5">
+                    <button class="w-full md:w-1/2 flex items-center justify-center gap-2 text-white border border-neutral/10 border-r-0 rounded-l-sm rounded-r-none font-header pt-0.5 pb-0.5 pl-5
                     pr-5 text-center transition-all
                     hover:border-secondary
                     hover:bg-[#8C6235]
                     hover:border
                     hover:rounded-2xl
                     hover:transition-all duration-75">
-                     <img src="/avatar.png" alt="usuario">Cliente
+                     <img src="/avatar.png" alt="usuario" class="w-5 h-5 object-contain invert brightness-200">
+                     <span class="text-sm font-medium">Cliente</span>
                     </button>
                     <button 
-                    class="flex border border-neutral/10 border-l-0 rounded-l-none rounded-r-sm font-header pt-0.5 pb-0.5 pl-5 pr-5 text-centerhover:border-secondary 
+                    class="w-full md:w-1/2 flex items-center justify-center gap-2 border border-neutral/10 border-l-0 rounded-l-none rounded-r-sm font-header pt-0.5 pb-0.5 pl-5 pr-5 text-centerhover:border-secondary 
                     hover:bg-[#8C6235]
                     hover:border
                     hover:rounded-2xl 
                     hover:transition-all duration-75">
-                    <img src="/tijeras.png" alt="tijeras" class="w-5 h-5 object-contain pr-">
+                    
+                    <img src="/tijeras.png" alt="tijeras" class="w-5 h-5 object-contain invert brightness-200 ">
+                    
                     <span class="text-sm font-medium">Barbero</span>
                     </button>     
                 </div>
@@ -56,10 +60,63 @@
                    
                     <div class="relative flex items-center
                     pl-8 pr-8">
-                        <span class="absolute left-11 text-neutral/40">📩</span>
-                        <input type="email" placeholder="tu@email.com" class="w-full bg-[#1e1e1e] border border-neutral/10 rounded-sm pl-12 pr-4 py-3 placeholder:bg-neutral/10 outline-none appearance-none">
+                    <img src="/Sobre.png" alt="sobre" class="absolute left-12 w-5 h-5 object-contain invert brightness-200 pointer-events-none">
+                        <span class="absolute left-11 text-neutral/40"></span>
+                        <input type="email" placeholder="tu@email.com" class="w-full bg-transparent border border-neutral/10 rounded-sm pl-12 pr-4 py-3 outline-none appearance-none ">
                     </div>
                 </div>
+                
+                <div class="">
+                    <label class="font-header pl-8 text-neutral/80 block mb-2">
+                        Contraseña
+                        <button class="text-xs pl-15 text-secondary
+                        hover:text-tertiary">
+                        ¿Olvidaste tu contraseña?
+                        </button>
+                    </label>
+
+                    <div class="relative flex items-center pl-8 pr-8">
+                        <img src="/candado.png" alt="candado" class="absolute left-11 w-5 h-5 object-contain invert brightness-200 pointer-events-none">
+
+                        <input type="password" 
+                        placeholder="• • • • • • • •" 
+                        class="w-full bg-transparent border border-neutral/10 rounded-sm pl-12 pr-4 py-3 outline-none appearance-none ">
+                    </div>   
+                </div>  
+
+                
+                
+
+                <div class="pl-8 pt-4">
+                    <label class="flex items-center gap-3 cursor-pointer select-none text-neutral/80 text-sm">
+                        <input type="checkbox" class="peer hidden">
+                        <div class="w-5 h-5 border border-neutral/20 rounded-sm bg-transparent flex items-center justify-center transition-all duration-150
+                        peer-checked:bg-[#8C6235] peer-checked:border-[#8C6235]">
+                        <svg class="w-3.5 h-3.5 text-white scale-0 transition-transform duration-150 peer-checked:scale-100" 
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        </div>
+                        <span class="text-xs font-header">Recordarme en este dispositivo</span>
+                    </label>
+                </div>
+
+                <div class="pt-3 text-center items-center pl-8 pr-8">
+                    <button class="border border-neutral/10 text-white font-header w-full rounded-sm
+                    hover:text-white
+                    hover:bg-secondary">
+                        Iniciar Sesion
+                    </button>
+                </div>
+
+                <div class="pt-3 text-center items-center pl-8 pr-8">
+                    <button class="border border-neutral/10 text-white font-header w-full rounded-sm
+                    hover:text-white
+                    hover:bg-secondary">
+                        Registrarse
+                    </button>
+                </div>
+
             </div>
         </div>
     </main>
